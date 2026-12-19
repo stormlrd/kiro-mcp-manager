@@ -1,5 +1,7 @@
 # KIRO MCP Manager by Stormlrd
 
+[![Support this project on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silentimperium)
+
 A Kiro extension for managing Model Context Protocol (MCP) servers with grouped templates and individual server control.
 
 For any bugs, feature requests please ensure you go to the github repo (click link on the right hand side) and lodge them through there.
